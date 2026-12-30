@@ -398,14 +398,40 @@ footer h4{color:#fff;font-size:1rem;margin-bottom:18px;letter-spacing:.04em}
 .hero h1{font-size:clamp(2.1rem,4.9vw,3.6rem);line-height:1.12;text-wrap:balance}
 .btn svg{width:20px;height:20px;flex:none}
 .hero .btn-gold,.work-cta .btn-gold{color:var(--navy-deep)}
-.hero-icons{display:flex;flex-wrap:wrap;gap:9px;max-width:430px}
+.hero-icons{display:flex;flex-wrap:wrap;gap:9px;max-width:440px}
+.hero-icons button{padding:0;border:0;background:none;border-radius:12px;line-height:0;outline:3px solid transparent;outline-offset:2px;transition:outline-color .25s}
+.hero-icons button.on{outline-color:#fff}
+.hero-icons button:focus-visible{outline-color:var(--gold)}
 .hero-icons img{border-radius:11px}
-.hero-phones{position:relative;height:540px}
-.phone{position:absolute;width:236px;border-radius:36px;padding:7px;background:#152223;box-shadow:0 26px 60px rgba(10,24,25,.45);overflow:hidden}
-.phone img{width:100%;height:auto;border-radius:29px}
-.p-c{left:50%;top:10px;margin-left:-118px;z-index:2}
-.p-l{left:calc(50% - 262px);top:62px;transform:rotate(-7deg)}
-.p-r{left:calc(50% + 26px);top:62px;transform:rotate(7deg)}
+.slider{min-width:0}
+.hero-phones{--w:224px;--step:122px;position:relative;height:500px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.hero-phones.drag{cursor:grabbing}
+.phone{position:absolute;left:50%;top:12px;width:var(--w);margin-left:calc(var(--w)/-2);border:0;border-radius:36px;padding:7px;background:#152223;box-shadow:0 20px 46px rgba(10,24,25,.42);overflow:hidden;cursor:inherit;transform:translateX(calc(var(--x)*var(--step))) rotate(var(--r)) scale(var(--s));transition:transform .45s var(--ease),opacity .3s;-webkit-tap-highlight-color:transparent}
+.drag .phone{transition:opacity .2s}
+.phone:focus-visible{outline-offset:4px}
+.phone img{width:100%;height:auto;border-radius:29px;pointer-events:none}
+.sl-bar{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px}
+.sl-bar p{width:250px;text-align:center;line-height:1.4}
+.sl-bar strong{display:block;color:#fff;font-size:1.1rem}
+.sl-bar small{color:rgba(255,255,255,.8);font-size:.9rem}
+.sl-arrow{width:48px;height:48px;flex:none;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:none;color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.sl-arrow:hover{background:#fff;color:var(--navy)}
+.sl-arrow svg{width:22px;height:22px}
+
+/* ============ GET THE APP ============ */
+.get-app{margin:auto;border:0;border-radius:24px;padding:34px 28px 28px;width:min(390px,calc(100vw - 32px));text-align:center;background:#fff;color:var(--ink);box-shadow:var(--shadow-lg)}
+.get-app::backdrop{background:rgba(20,38,39,.68)}
+.get-app>img{margin:0 auto 14px;border-radius:19px;box-shadow:0 0 0 1px var(--line)}
+.get-app h2{font-size:1.4rem;margin-bottom:6px}
+.get-app p{color:var(--gray)}
+.get-app .ga-q{color:var(--navy);font-weight:700;font-size:1.06rem;margin:20px 0 12px}
+.ga-row{display:flex;gap:12px}
+.ga-row .store{flex:1;justify-content:center;min-height:56px;font-size:1.04rem}
+.ga-row .store[hidden]{display:none}
+.ga-row .store svg{width:22px;height:22px}
+.get-app .ga-note{font-size:.92rem;margin-top:12px}
+.ga-close{position:absolute;top:10px;inset-inline-end:10px;width:44px;height:44px;border:0;background:none;font-size:1.8rem;line-height:1;color:var(--gray);border-radius:50%}
+.ga-close:hover{background:var(--cream)}
 
 /* ============ CLIENT LOGOS ============ */
 .clients{background:var(--white);padding:46px 0 40px}
@@ -546,12 +572,13 @@ body.modal-open{overflow:hidden}
   .hero-cta-row{margin-bottom:26px}
   .hero-icons{gap:7px;max-width:330px}
   .hero-icons img{width:38px;height:38px;border-radius:9px}
-  .hero-phones{height:300px;overflow:hidden;margin-inline:-20px}
-  .phone{width:170px;border-radius:28px;padding:5px}
-  .phone img{border-radius:23px}
-  .p-c{margin-left:-85px;top:6px}
-  .p-l{left:calc(50% - 186px);top:44px}
-  .p-r{left:calc(50% + 16px);top:44px}
+  .hero{padding-bottom:34px}
+  .slider{margin-inline:-20px}
+  .hero-phones{--w:178px;--step:75px;height:412px;overflow:hidden}
+  .phone{border-radius:29px;padding:5px}
+  .phone img{border-radius:24px}
+  .sl-bar{margin-top:4px}
+  .sl-bar p{width:220px}
   .client-logo{width:128px;height:76px;padding:8px 14px}
   .client-logo img{max-height:58px;max-width:100px}
   .app-grid,.site-grid{grid-template-columns:1fr;margin-top:26px}
@@ -625,11 +652,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#apps" class="btn btn-gold" data-i18n="hero_cta">See our live work</a>
         <a href="https://wa.me/971503672084" target="_blank" rel="noopener" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب">Chat on WhatsApp</span></a>
       </div>
-      <a href="#apps" class="hero-icons" aria-label="See our live apps"><img src="img/apps/corner-icon.webp" width="46" height="46" alt="CORNER Shopping"><img src="img/apps/sarh-icon.webp" width="46" height="46" alt="Sarh"><img src="img/apps/madeinuae-icon.webp" width="46" height="46" alt="Made in UAE"><img src="img/apps/motozzle-icon.webp" width="46" height="46" alt="Motozzle"><img src="img/apps/eqra-icon.webp" width="46" height="46" alt="Eqra Wartaqi"><img src="img/apps/catering-icon.webp" width="46" height="46" alt="Catering Community"><img src="img/apps/wanasa-icon.webp" width="46" height="46" alt="Wanasa"><img src="img/apps/shshopping-icon.webp" width="46" height="46" alt="SH Shopping"><img src="img/apps/shopajy-icon.webp" width="46" height="46" alt="Shopajy"><img src="img/apps/greenisland-icon.webp" width="46" height="46" alt="Green Island Butchery"><img src="img/apps/rationhome-icon.webp" width="46" height="46" alt="Ration Home"><img src="img/apps/deadlines-icon.webp" width="46" height="46" alt="Deadlines UAE"><img src="img/apps/alhor-icon.webp" width="46" height="46" alt="ALHOR"><img src="img/apps/techverge-icon.webp" width="46" height="46" alt="TechVerge"></a>
+      <div class="hero-icons"><button type="button" data-go="0" aria-label="CORNER Shopping"><img src="img/apps/corner-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="1" aria-label="Shopajy"><img src="img/apps/shopajy-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="2" aria-label="Eqra Wartaqi" class=on><img src="img/apps/eqra-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="3" aria-label="SH Shopping"><img src="img/apps/shshopping-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="4" aria-label="ALHOR"><img src="img/apps/alhor-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="5" aria-label="Sarh"><img src="img/apps/sarh-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="6" aria-label="Made in UAE"><img src="img/apps/madeinuae-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="7" aria-label="Motozzle"><img src="img/apps/motozzle-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="8" aria-label="Catering Community"><img src="img/apps/catering-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="9" aria-label="Wanasa"><img src="img/apps/wanasa-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="10" aria-label="Green Island Butchery"><img src="img/apps/greenisland-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="11" aria-label="Ration Home"><img src="img/apps/rationhome-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="12" aria-label="Deadlines UAE"><img src="img/apps/deadlines-icon.webp" width="46" height="46" alt=""></button><button type="button" data-go="13" aria-label="TechVerge"><img src="img/apps/techverge-icon.webp" width="46" height="46" alt=""></button></div>
     </div>
-    <div class="hero-phones" aria-hidden="true"><div class="phone p-l"><img src="img/apps/motozzle-1.webp" width="420" height="912" alt=""></div><div class="phone p-r"><img src="img/apps/madeinuae-1.webp" width="420" height="912" alt=""></div><div class="phone p-c"><img src="img/apps/eqra-1.webp" width="420" height="912" alt="" fetchpriority="high"></div></div>
+    <div class="slider" id="slider">
+      <div class="hero-phones" id="phones" dir="ltr">
+        <button type="button" class="phone" style="--x:-1.72;--s:0.72;--r:-12deg;opacity:1;z-index:18" tabindex="-1" data-n-en="CORNER Shopping" data-n-ar="كورنر للتسوق" data-d-en="Shop many UAE stores in one app, with an AI assistant you can talk to." data-d-ar="تسوّق من متاجر إماراتية كثيرة في تطبيق واحد، مع مساعد ذكي تتحدث إليه." data-icon="img/apps/corner-icon.webp" data-ios="https://apps.apple.com/ae/app/id6762640344" data-android="https://play.google.com/store/apps/details?id=com.codingeagle.yomi" aria-label="CORNER Shopping"><img src="img/slider/corner.webp" width="480" height="1010" alt="" draggable="false"></button>
+        <button type="button" class="phone" style="--x:-1;--s:0.86;--r:-7deg;opacity:1;z-index:19" tabindex="-1" data-n-en="Shopajy" data-n-ar="شوباجي" data-d-en="Online shopping across many categories." data-d-ar="تسوّق إلكتروني في أقسام متنوعة." data-icon="img/apps/shopajy-icon.webp" data-ios="https://apps.apple.com/ae/app/id6777558843" data-android="https://play.google.com/store/apps/details?id=com.shopajy" aria-label="Shopajy"><img src="img/slider/shopajy.webp" width="480" height="1010" alt="" draggable="false"></button>
+        <button type="button" class="phone" style="--x:0;--s:1;--r:0deg;opacity:1;z-index:20" tabindex="0" data-n-en="Eqra Wartaqi" data-n-ar="اقرأ وارتقِ" data-d-en="A UAE bookstore, with delivery across the Emirates." data-d-ar="مكتبة إماراتية مع توصيل إلى جميع الإمارات." data-icon="img/apps/eqra-icon.webp" data-ios="https://apps.apple.com/ae/app/id6835354068" data-android="https://play.google.com/store/apps/details?id=ae.eqrawartaqi.app" aria-label="Eqra Wartaqi"><img src="img/slider/eqra.webp" width="480" height="1010" alt="" draggable="false" fetchpriority="high"></button>
+        <button type="button" class="phone" style="--x:1;--s:0.86;--r:7deg;opacity:1;z-index:19" tabindex="-1" data-n-en="SH Shopping" data-n-ar="SH للتسوق" data-d-en="Household essentials, fashion and home décor." data-d-ar="مستلزمات منزلية وأزياء وديكور." data-icon="img/apps/shshopping-icon.webp" data-ios="https://apps.apple.com/ae/app/id6744861147" data-android="https://play.google.com/store/apps/details?id=com.codingeagle.SHShopping" aria-label="SH Shopping"><img src="img/slider/shshopping.webp" width="480" height="1010" alt="" draggable="false"></button>
+        <button type="button" class="phone" style="--x:1.72;--s:0.72;--r:12deg;opacity:1;z-index:18" tabindex="-1" data-n-en="ALHOR" data-n-ar="الحر" data-d-en="Hunting and camping equipment store." data-d-ar="متجر مستلزمات الصيد والرحلات." data-icon="img/apps/alhor-icon.webp" data-ios="https://apps.apple.com/gb/app/alhor/id1664758845" data-android="https://play.google.com/store/apps/details?id=com.halfmad.alhor.app" aria-label="ALHOR"><img src="img/slider/alhor.webp" width="480" height="1010" alt="" draggable="false"></button>
+        <button type="button" class="phone" style="--x:2.1;--s:0.6;--r:15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Sarh" data-n-ar="صرح" data-d-en="Building materials marketplace. Post a request and compare supplier offers." data-d-ar="سوق لمواد البناء. انشر طلبك وقارن عروض الموردين." data-icon="img/apps/sarh-icon.webp" data-ios="https://apps.apple.com/ae/app/id6823615589" data-android="https://play.google.com/store/apps/details?id=com.codingeagles.sarh" aria-label="Sarh"><img src="img/slider/sarh.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:2.1;--s:0.6;--r:15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Made in UAE" data-n-ar="صنع في الإمارات" data-d-en="Marketplace for products made across the Emirates." data-d-ar="سوق للمنتجات المصنوعة في الإمارات." data-icon="img/apps/madeinuae-icon.webp" data-ios="https://apps.apple.com/ae/app/id6782914328" data-android="https://play.google.com/store/apps/details?id=com.codingeagle.madeinuae" aria-label="Made in UAE"><img src="img/slider/madeinuae.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:2.1;--s:0.6;--r:15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Motozzle" data-n-ar="موتوزل" data-d-en="Buy, sell, rent and export cars in the UAE." data-d-ar="بيع وشراء وتأجير وتصدير السيارات في الإمارات." data-icon="img/apps/motozzle-icon.webp" data-ios="https://apps.apple.com/ae/app/id6821060889" data-android="https://play.google.com/store/apps/details?id=com.motozzle.app" aria-label="Motozzle"><img src="img/slider/motozzle.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:2.1;--s:0.6;--r:15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Catering Community" data-n-ar="مجتمع الكيترينج" data-d-en="Find caterers and event vendors for any occasion." data-d-ar="اعثر على شركات الضيافة ومورّدي المناسبات." data-icon="img/apps/catering-icon.webp" data-ios="https://apps.apple.com/ae/app/id6827168141" data-android="https://play.google.com/store/apps/details?id=com.codingeagles.catering" aria-label="Catering Community"><img src="img/slider/catering.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:-2.1;--s:0.6;--r:-15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Wanasa" data-n-ar="ونسة" data-d-en="A kids’ toy store in Kuwait." data-d-ar="متجر ألعاب أطفال في الكويت." data-icon="img/apps/wanasa-icon.webp" data-ios="https://apps.apple.com/ae/app/id6670153552" data-android="https://play.google.com/store/apps/details?id=com.wanasahapp" aria-label="Wanasa"><img src="img/slider/wanasa.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:-2.1;--s:0.6;--r:-15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Green Island Butchery" data-n-ar="ملحمة الجزيرة الخضراء" data-d-en="Order fresh meat, choosing the cut and packaging." data-d-ar="اطلب اللحوم الطازجة واختر التقطيع والتغليف." data-icon="img/apps/greenisland-icon.webp" data-ios="https://apps.apple.com/ae/app/id6746166638" data-android="https://play.google.com/store/apps/details?id=com.greenislandapp" aria-label="Green Island Butchery"><img src="img/slider/greenisland.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:-2.1;--s:0.6;--r:-15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Ration Home" data-n-ar="راشن هوم" data-d-en="Fresh meat and groceries delivered in the UAE." data-d-ar="توصيل اللحوم الطازجة والمواد الغذائية في الإمارات." data-icon="img/apps/rationhome-icon.webp" data-ios="https://apps.apple.com/ae/app/id6502933155" data-android="https://play.google.com/store/apps/details?id=com.codingeagle.rationhome" aria-label="Ration Home"><img src="img/slider/rationhome.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:-2.1;--s:0.6;--r:-15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="Deadlines UAE" data-n-ar="Deadlines UAE" data-d-en="Scan a document and get reminded before it expires." data-d-ar="صوّر وثيقتك وتلقَّ تذكيراً قبل انتهائها." data-icon="img/apps/deadlines-icon.webp" data-ios="https://apps.apple.com/ae/app/id6843985846" data-android="" aria-label="Deadlines UAE"><img src="img/slider/deadlines.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+        <button type="button" class="phone" style="--x:-2.1;--s:0.6;--r:-15deg;opacity:0;z-index:1" tabindex="-1" data-n-en="TechVerge" data-n-ar="تك فيرج" data-d-en="Mobile accessories, audio and car gadgets." data-d-ar="إكسسوارات الجوال والصوتيات وأجهزة السيارات." data-icon="img/apps/techverge-icon.webp" data-ios="https://apps.apple.com/ph/app/techverge/id6520393543" data-android="https://play.google.com/store/apps/details?id=com.codingeagle.techVerge" aria-label="TechVerge"><img src="img/slider/techverge.webp" width="480" height="1010" alt="" draggable="false" loading="lazy"></button>
+      </div>
+      <div class="sl-bar" dir="ltr"><button type="button" class="sl-arrow" data-step="-1" aria-label="Previous app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><p><strong id="slName" aria-live="polite">Eqra Wartaqi</strong><small data-i18n="sl_hint">Slide, then tap an app to try it</small></p><button type="button" class="sl-arrow" data-step="1" aria-label="Next app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
   </div>
 </section>
+
+<!-- ============ GET THE APP (opens from the slider) ============ -->
+<dialog class="get-app" id="getApp" aria-labelledby="gaName">
+  <button type="button" class="ga-close" aria-label="Close">&times;</button>
+  <img id="gaIcon" src="img/apps/eqra-icon.webp" width="84" height="84" alt="">
+  <h2 id="gaName">Eqra Wartaqi</h2>
+  <p id="gaDesc"></p>
+  <p class="ga-q" data-i18n="ga_q">Which phone do you have?</p>
+  <div class="ga-row">
+    <a id="gaIos" class="store" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-i18n="ga_ios">iPhone</span></a>
+    <a id="gaAndroid" class="store" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-i18n="ga_android">Android</span></a>
+  </div>
+  <p class="ga-note" id="gaNote" data-i18n="ga_only" hidden>This app is on iPhone only for now.</p>
+</dialog>
 
 <!-- ============ CLIENT LOGOS ============ -->
 <section class="clients" aria-label="Our clients">
@@ -1229,6 +1288,11 @@ const I18N = {
 en:{
   nav_sites:"Websites",
   nav_apps:"Apps",
+  ga_only:"This app is on iPhone only for now.",
+  ga_android:"Android",
+  ga_ios:"iPhone",
+  ga_q:"Which phone do you have?",
+  sl_hint:"Slide, then tap an app to try it",
   ai_b:"Visit watsin.net",
   ai_sub:"Watsin is our own platform. Its agents reply on WhatsApp, Instagram and your website, and it is live today.",
   ai_h2:"AI agents that answer your customers",
@@ -1311,6 +1375,11 @@ en:{
 ar:{
   nav_sites:"المواقع",
   nav_apps:"التطبيقات",
+  ga_only:"هذا التطبيق متوفر على آيفون فقط حالياً.",
+  ga_android:"أندرويد",
+  ga_ios:"آيفون",
+  ga_q:"ما نوع هاتفك؟",
+  sl_hint:"اسحب ثم اضغط على التطبيق لتجربته",
   ai_b:"زيارة watsin.net",
   ai_sub:"واتسن منصتنا الخاصة. يرد وكلاؤها على واتساب وإنستغرام وموقعك، وهي تعمل الآن.",
   ai_h2:"وكلاء ذكاء اصطناعي يردّون على عملائك",
@@ -1419,6 +1488,7 @@ function applyLang(next){
     ? "DUNE | خدمات الذكاء الاصطناعي وتطوير تطبيقات الجوال في دبي"
     : "DUNE | AI Services & Mobile App Development Company in Dubai, UAE";
   lang = next;
+  document.dispatchEvent(new Event("langchange"));
   // AI Agents page links open in the same language
   document.querySelectorAll("a[data-agents-link]").forEach(a=>{
     a.setAttribute("href", next === "ar" ? "agents.html?lang=ar" : "agents.html");
@@ -1429,6 +1499,90 @@ function applyLang(next){
   });
 }
 langToggle.addEventListener("click", ()=> applyLang(lang === "en" ? "ar" : "en"));
+
+/* ================= APP SLIDER ================= */
+(function(){
+  const stage = document.getElementById("phones");
+  if(!stage) return;
+  const phones = [...stage.children], N = phones.length;
+  const icons = [...document.querySelectorAll("[data-go]")];
+  const nameEl = document.getElementById("slName");
+  const mod = v => ((v % N) + N) % N;
+  let pos = 2, moved = false;
+  const cur = ()=> mod(Math.round(pos));
+  const label = (el,k)=> el.getAttribute("data-" + k + (lang === "ar" ? "-ar" : "-en"));
+  // nearest distance from the middle on an endless loop
+  const dist = i => { let d = mod(i - pos); return d > N/2 ? d - N : d; };
+  function place(){
+    phones.forEach((p,i)=>{
+      const d = dist(i), a = Math.abs(d), g = d < 0 ? -1 : 1;
+      p.style.setProperty("--x", g * (a <= 1 ? a : 1 + (Math.min(a,3) - 1) * .72));
+      p.style.setProperty("--s", 1 - .14 * Math.min(a,3));
+      p.style.setProperty("--r", g * (a <= 1 ? 7 * a : 7 + 5 * (Math.min(a,3) - 1)) + "deg");
+      p.style.opacity = Math.max(0, Math.min(1, (2.75 - a) * 2));
+      p.style.visibility = a > 3.2 ? "hidden" : "visible";
+      p.style.zIndex = Math.round(20 - a * 2);
+    });
+  }
+  function settle(){
+    pos = Math.round(pos); place();
+    const c = cur();
+    phones.forEach((p,i)=> p.tabIndex = i === c ? 0 : -1);
+    icons.forEach((b,i)=>{ b.classList.toggle("on", i === c); b.setAttribute("aria-current", i === c); });
+    nameEl.textContent = label(phones[c], "n");
+  }
+  document.querySelectorAll("[data-step]").forEach(b=> b.addEventListener("click", ()=>{ pos += +b.dataset.step; settle(); }));
+  icons.forEach((b,i)=> b.addEventListener("click", ()=>{ pos += dist(i); settle(); }));
+  stage.addEventListener("keydown", e=>{
+    const s = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if(!s) return;
+    e.preventDefault(); pos += s; settle(); phones[cur()].focus({preventScroll:true});
+  });
+  // swipe on phones, drag with a mouse
+  let id = null, x0 = 0, p0 = 0, step = 1, lastX = 0, lastT = 0, v = 0;
+  stage.addEventListener("pointerdown", e=>{
+    if(e.button || id !== null) return;
+    id = e.pointerId; x0 = lastX = e.clientX; p0 = pos; lastT = e.timeStamp; v = 0; moved = false;
+    step = parseFloat(getComputedStyle(stage).getPropertyValue("--step")) || 100;
+  });
+  window.addEventListener("pointermove", e=>{
+    if(e.pointerId !== id) return;
+    if(!moved && Math.abs(e.clientX - x0) < 7) return;
+    if(!moved){ moved = true; stage.classList.add("drag"); }
+    const dt = e.timeStamp - lastT;
+    if(dt > 0){ v = (e.clientX - lastX) / dt; lastX = e.clientX; lastT = e.timeStamp; }
+    pos = p0 - (e.clientX - x0) / step; place();
+  });
+  const end = e=>{
+    if(e.pointerId !== id) return;
+    id = null; stage.classList.remove("drag");
+    if(!moved) return;
+    if(e.type === "pointerup" && e.timeStamp - lastT < 80 && Math.abs(v) > .35){
+      pos -= Math.sign(v) * Math.min(2, Math.abs(v)) * .6;
+    }
+    settle();
+  };
+  window.addEventListener("pointerup", end);
+  window.addEventListener("pointercancel", end);
+
+  // tap an app: ask iPhone or Android, then open its store page
+  const dlg = document.getElementById("getApp"), $ = i => document.getElementById(i);
+  phones.forEach((p,i)=> p.addEventListener("click", e=>{
+    if(moved && e.detail){ return; }
+    pos += dist(i); settle();
+    $("gaIcon").src = p.dataset.icon;
+    $("gaName").textContent = label(p, "n");
+    $("gaDesc").textContent = label(p, "d");
+    $("gaIos").href = p.dataset.ios;
+    $("gaAndroid").hidden = !p.dataset.android;
+    if(p.dataset.android) $("gaAndroid").href = p.dataset.android;
+    $("gaNote").hidden = !!p.dataset.android;
+    dlg.showModal();
+  }));
+  dlg.addEventListener("click", e=>{ if(e.target === dlg || e.target.closest(".ga-close, .store")) dlg.close(); });
+  document.addEventListener("langchange", settle);
+  settle();
+})();
 
 /* ================= LIVE WORK =================
    App and website cards are plain HTML in the "LIVE APPS" and "LIVE WEBSITES"

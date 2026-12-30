@@ -11,7 +11,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DUNE | AI Services & Mobile App Development Company in Dubai, UAE</title>
-<meta name="description" content="DUNE is a UAE-based AI services and mobile app development company. Custom mobile applications, machine learning services, AI solutions & digital transformation. Try our AI Agents.">
+<meta name="description" content="DUNE is a mobile app, website and AI development company in Dubai, UAE. See 14 live apps and 16 live websites we have worked on, and try them yourself.">
 <meta name="keywords" content="mobile app development, AI services, custom mobile applications, AI solutions, app development company, machine learning services, digital transformation, software development agency, Dubai, UAE">
 <meta name="robots" content="index, follow">
 <meta name="author" content="DUNE AI">
@@ -392,58 +392,89 @@ footer h4{color:#fff;font-size:1rem;margin-bottom:18px;letter-spacing:.04em}
 .wa-float:hover .wa-tip,.wa-float:focus-visible .wa-tip{opacity:1;transform:translateX(0)}
 .wa-tip small{display:block;color:var(--gray);font-weight:500;direction:ltr}
 
-/* ============ OUR WORKS ============ */
-.works{background:var(--white)}
-/* ============ HAPPY CUSTOMERS MARQUEE ============ */
-.clients{background:var(--cream);padding:50px 0 18px}
-.clients-title{text-align:center;color:var(--gray);font-weight:600;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:30px}
-.marquee{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marquee-track{display:flex;align-items:center;gap:58px;width:max-content;animation:marquee 34s linear infinite}
+/* ============ HERO (phones) ============ */
+.hero{min-height:0;padding:138px 0 84px}
+.hero-grid{grid-template-columns:1.05fr .95fr}
+.hero h1{font-size:clamp(2.1rem,4.9vw,3.6rem);line-height:1.12;text-wrap:balance}
+.btn svg{width:20px;height:20px;flex:none}
+.hero .btn-gold,.work-cta .btn-gold{color:var(--navy-deep)}
+.hero-icons{display:flex;flex-wrap:wrap;gap:9px;max-width:430px}
+.hero-icons img{border-radius:11px}
+.hero-phones{position:relative;height:540px}
+.phone{position:absolute;width:236px;border-radius:36px;padding:7px;background:#152223;box-shadow:0 26px 60px rgba(10,24,25,.45);overflow:hidden}
+.phone img{width:100%;height:auto;border-radius:29px}
+.p-c{left:50%;top:10px;margin-left:-118px;z-index:2}
+.p-l{left:calc(50% - 262px);top:62px;transform:rotate(-7deg)}
+.p-r{left:calc(50% + 26px);top:62px;transform:rotate(7deg)}
+
+/* ============ CLIENT LOGOS ============ */
+.clients{background:var(--white);padding:46px 0 40px}
+.clients-title{text-align:center;font-size:1.3rem;margin-bottom:24px}
+.marquee{overflow:hidden}
+.marquee-track{display:flex;align-items:center;width:max-content;animation:marquee 90s linear infinite}
+.marquee-track.back{animation-direction:reverse}
 .marquee:hover .marquee-track{animation-play-state:paused}
-html[dir="rtl"] .marquee-track{animation-direction:reverse}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.client-logo{flex:none;height:60px;min-width:130px;display:flex;align-items:center;justify-content:center;padding:0 6px}
-.client-logo img{max-height:60px;max-width:160px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.65;transition:filter .3s var(--ease),opacity .3s var(--ease)}
-.client-logo img:hover{filter:grayscale(0);opacity:1}
-.client-ph{display:none;font-weight:700;color:var(--navy);opacity:.4;letter-spacing:.05em;font-size:.95rem;white-space:nowrap;border:1.5px dashed var(--line);border-radius:10px;padding:14px 22px}
-.client-logo.empty .client-ph{display:block}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.client-logo{flex:none;width:158px;height:92px;display:flex;align-items:center;justify-content:center;padding:10px 20px}
+.client-logo img{max-height:72px;max-width:118px;width:auto;height:auto;object-fit:contain}
+@media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee-track{animation:none!important}}
 
-/* ============ OUR WORKS ============ */
-.works-tabs{display:flex;gap:10px;margin:28px 0 34px;flex-wrap:wrap}
-.wtab{border:1.5px solid var(--line);background:var(--cream);color:var(--navy);font-weight:600;font-size:.92rem;padding:11px 24px;border-radius:999px;min-height:44px;transition:all .3s var(--ease)}
-.wtab:hover{border-color:var(--gold);color:var(--gold)}
-.wtab.active{background:var(--navy);border-color:var(--navy);color:#fff}
-.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.work-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s var(--ease);display:flex;flex-direction:column}
-.work-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-md)}
-.work-card.hide{display:none}
-.work-thumb{aspect-ratio:4/3;background:var(--navy);position:relative;overflow:hidden}
-.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
-.work-card:hover .work-thumb img{transform:scale(1.06)}
-.work-thumb .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;font-size:2.1rem;letter-spacing:.12em}
-.work-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
-.work-body h3{font-size:1.08rem}
-.work-cat{display:inline-flex;align-self:flex-start;background:var(--gold-dim);color:var(--navy);font-size:.74rem;font-weight:600;padding:4px 12px;border-radius:999px;letter-spacing:.04em}
-.work-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
-.work-links a{display:inline-flex;align-items:center;gap:7px;font-size:.82rem;font-weight:600;color:var(--navy);border:1.5px solid var(--line);background:#fff;padding:8px 14px;border-radius:9px;min-height:38px;transition:all .25s}
-.work-links a:hover{border-color:var(--gold);color:var(--gold)}
-.work-links svg{width:13px;height:13px;flex:none}
-html[dir="rtl"] .work-links svg{transform:scaleX(-1)}
+/* ============ LIVE APPS ============ */
+.works{background:var(--cream)}
+.works,.sites{scroll-margin-top:56px}
+.app-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 26px;margin-top:36px}
+.app-card{grid-column:span 2;display:flex;flex-direction:column}
+.app-card:nth-child(-n+2){grid-column:span 3}
+.app-shots{display:flex;justify-content:center;gap:16px;height:330px;padding:30px 24px 0;border-radius:22px;overflow:hidden}
+.app-shots img{width:172px;height:auto;align-self:flex-start;border-radius:18px 18px 0 0;box-shadow:0 0 0 1px rgba(255,255,255,.18);transition:transform .45s var(--ease)}
+.app-shots img:last-child{margin-top:34px}
+.app-card:nth-child(-n+2) .app-shots{height:400px;gap:26px}
+.app-card:nth-child(-n+2) .app-shots img{width:218px}
+.app-shots:hover img{transform:translateY(-14px)}
+.app-info{display:flex;gap:14px;margin:18px 0 14px}
+.app-icon{width:60px;height:60px;border-radius:14px;flex:none}
+.app-info h3{font-size:1.14rem}
+.app-info p{color:var(--gray);font-size:.95rem;line-height:1.5}
+.store-row{display:flex;flex-wrap:wrap;gap:10px}
+.store{display:inline-flex;align-items:center;gap:9px;background:var(--navy-deep);color:#fff;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:600;font-size:.9rem;transition:background .2s}
+.store:hover{background:var(--navy-soft)}
+.store svg{width:18px;height:18px;flex:none}
+.app-extra{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:.9rem;color:var(--gray)}
+.app-extra img{border-radius:7px}
+.app-extra a{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:6px 2px}
+.more-btn{display:none}
 
-/* ============ UAE ANIMATION ============ */
-.uae-anim{width:100%;height:auto;display:block}
-.skl{fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1300;stroke-dashoffset:1300;animation:draw 2.8s var(--ease) forwards}
-.skl.d1{animation-delay:.25s}.skl.d2{animation-delay:.55s}.skl.d3{animation-delay:.85s}.skl.d4{animation-delay:1.15s}
-@keyframes draw{to{stroke-dashoffset:0}}
-.star{fill:var(--gold-light);animation:twinkle 2.6s ease-in-out infinite}
-.star.s2{animation-delay:.7s}.star.s3{animation-delay:1.3s}.star.s4{animation-delay:1.9s}
-@keyframes twinkle{0%,100%{opacity:.2}50%{opacity:1}}
-.moon{fill:var(--gold);animation:moonglow 4s ease-in-out infinite}
-@keyframes moonglow{0%,100%{filter:drop-shadow(0 0 3px rgba(214,115,47,.4));opacity:.85}50%{filter:drop-shadow(0 0 12px rgba(214,115,47,.95));opacity:1}}
-.flag-band{animation:flagwave 3s ease-in-out infinite;transform-origin:352px 200px}
-@keyframes flagwave{0%,100%{transform:skewY(0deg)}50%{transform:skewY(-1.6deg)}}
-.uae-caption{text-align:center;color:rgba(255,255,255,.72);font-size:.85rem;margin-top:14px;letter-spacing:.06em}
+/* ============ LIVE WEBSITES ============ */
+.sites{background:var(--white)}
+.site-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:34px 26px;margin-top:36px}
+.site-card{grid-column:span 4;display:flex;flex-direction:column;gap:14px}
+.site-card:nth-child(-n+4){grid-column:span 6}
+.browser{display:block;border:1px solid #cfdad8;border-radius:12px;overflow:hidden;background:#fff}
+.bar{display:flex;align-items:center;gap:6px;background:#e8eeed;padding:9px 12px}
+.bar i{width:9px;height:9px;border-radius:50%;background:#b3c3c0}
+.bar b{font-weight:500;font-size:.8rem;color:var(--navy);background:#fff;border-radius:6px;padding:2px 12px;margin-left:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.view{display:block;aspect-ratio:16/10;overflow:hidden}
+.view img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:object-position 1.2s var(--ease)}
+.site-card:hover .view img,.site-card:focus-visible .view img,.site-card.play .view img{object-position:50% 100%;transition:object-position 9s linear}
+.site-card.still .view img{object-position:50% 50%!important}
+.site-info{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.site-info strong{display:block;color:var(--navy);font-size:1.06rem;line-height:1.35}
+.site-info small{color:var(--gray);font-size:.92rem}
+.site-info em{font-style:normal;font-weight:600;font-size:.88rem;color:var(--navy);border:1.5px solid var(--navy);border-radius:9px;padding:8px 14px;white-space:nowrap;transition:background .2s,color .2s}
+.site-card:hover em{background:var(--navy);color:#fff}
+.work-cta{margin-top:60px;background:var(--navy);border-radius:22px;padding:34px 38px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px}
+.work-cta p{color:#fff;font-weight:700;font-size:1.35rem;line-height:1.35;max-width:520px}
+.work-cta div,.ai-btns{display:flex;flex-wrap:wrap;gap:12px}
 
+/* ============ AI AGENTS PLATFORM ============ */
+.aiwork{background:var(--cream)}
+.ai-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.ai-btns{margin-top:26px}
+.btn-line{border:1.5px solid var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.aiwork .browser img{width:100%;height:auto}
+
+.toast:empty{visibility:hidden}
 /* ============ PRIVACY MODAL ============ */
 .modal-overlay{position:fixed;inset:0;background:rgba(42,65,67,.62);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:1300;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
 .modal-overlay.open{opacity:1;pointer-events:auto}
@@ -473,7 +504,7 @@ body.modal-open{overflow:hidden}
   .hero-visual{margin-top:10px}
   .why-grid,.consult-grid,.contact-grid,.loc-grid{grid-template-columns:1fr;gap:36px}
   .why-quote{position:static;display:inline-block;margin-top:18px}
-  .services-grid,.sol-grid,.works-grid{grid-template-columns:repeat(2,1fr)}
+  .services-grid,.sol-grid{grid-template-columns:repeat(2,1fr)}
   .stats-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:760px){
@@ -482,14 +513,12 @@ body.modal-open{overflow:hidden}
   .hamburger{display:flex}
   .lang-toggle .lt-label{display:none}
   .lang-toggle{padding:9px 13px}
-  .featured-grid,.services-grid,.works-grid,.form-row{grid-template-columns:1fr}
+  .featured-grid,.services-grid,.form-row{grid-template-columns:1fr}
   .sol-grid{grid-template-columns:repeat(2,1fr);gap:12px}
   .loc-info{grid-template-columns:1fr}
   .stats-grid{grid-template-columns:repeat(2,1fr)}
   .form-card{padding:26px 20px}
   .modal-body{padding:20px 18px}
-  .works-tabs{gap:8px}
-  .wtab{padding:10px 18px;font-size:.86rem}
   .wa-float{bottom:22px;inset-inline-end:22px}
   .wa-tip{display:none}
   .footer-grid{grid-template-columns:1fr;gap:30px}
@@ -501,6 +530,37 @@ body.modal-open{overflow:hidden}
   .chip-ai{inset-inline-start:-8px}
   .chip-app{inset-inline-end:-8px}
   .scroll-hint{display:none}
+}
+@media (max-width:1024px){
+  .app-grid,.site-grid{grid-template-columns:repeat(2,1fr)}
+  .app-card,.app-card:nth-child(-n+2),.site-card,.site-card:nth-child(-n+4){grid-column:span 1}
+  .app-card:nth-child(-n+2) .app-shots{height:330px;gap:16px}
+  .app-card:nth-child(-n+2) .app-shots img{width:172px}
+  .hero-icons{margin-inline:auto;justify-content:center}
+  .ai-grid{grid-template-columns:1fr}
+  .nav-links a{padding:10px 9px;font-size:.88rem}
+}
+@media (max-width:760px){
+  .hero{padding:104px 0 0}
+  .hero-grid{gap:30px}
+  .hero-cta-row{margin-bottom:26px}
+  .hero-icons{gap:7px;max-width:330px}
+  .hero-icons img{width:38px;height:38px;border-radius:9px}
+  .hero-phones{height:300px;overflow:hidden;margin-inline:-20px}
+  .phone{width:170px;border-radius:28px;padding:5px}
+  .phone img{border-radius:23px}
+  .p-c{margin-left:-85px;top:6px}
+  .p-l{left:calc(50% - 186px);top:44px}
+  .p-r{left:calc(50% + 16px);top:44px}
+  .client-logo{width:128px;height:76px;padding:8px 14px}
+  .client-logo img{max-height:58px;max-width:100px}
+  .app-grid,.site-grid{grid-template-columns:1fr;margin-top:26px}
+  .app-shots,.app-card:nth-child(-n+2) .app-shots{height:290px;padding:24px 16px 0}
+  .app-shots img,.app-card:nth-child(-n+2) .app-shots img{width:46%;max-width:172px}
+  .collapsed>:nth-child(n+7){display:none}
+  .collapsed+.more-btn{display:flex;width:100%;margin-top:28px}
+  .work-cta{padding:26px 22px;margin-top:40px}
+  .work-cta div,.work-cta .btn{width:100%}
 }
 /* RTL fine-tuning */
 html[dir="rtl"] body{letter-spacing:0}
@@ -525,6 +585,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </span>
     </a>
     <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#apps" data-i18n="nav_apps">Apps</a>
+      <a href="#websites" data-i18n="nav_sites">Websites</a>
       <a href="#services" data-i18n="nav_services">Services</a>
       <a href="agents.html" data-agents-link data-i18n="nav_agents">AI Agents</a>
       <a href="#about" data-i18n="nav_about">About</a>
@@ -543,7 +605,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 <div class="menu-overlay" id="menuOverlay"></div>
 <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
-  <a href="#services" data-i18n="nav_services">Services</a>
+  <a href="#apps" data-i18n="nav_apps">Apps</a>
+      <a href="#websites" data-i18n="nav_sites">Websites</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
   <a href="agents.html" data-agents-link data-i18n="nav_agents">AI Agents</a>
   <a href="#about" data-i18n="nav_about">About</a>
   <a href="#contact" data-i18n="nav_contact">Contact</a>
@@ -553,122 +617,237 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="main">
 <!-- ============ HERO ============ -->
 <section class="hero" id="hero">
-  <div class="hero-orb orb-1"></div>
-  <div class="hero-orb orb-2"></div>
   <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 data-i18n="hero_h1">We build apps and websites you can try right now</h1>
+      <p class="hero-sub" data-i18n="hero_sub">DUNE is a mobile app, website and AI company in Dubai. 14 apps and 16 websites below are live. Open any of them before you talk to us.</p>
+      <div class="hero-cta-row">
+        <a href="#apps" class="btn btn-gold" data-i18n="hero_cta">See our live work</a>
+        <a href="https://wa.me/971503672084" target="_blank" rel="noopener" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب">Chat on WhatsApp</span></a>
+      </div>
+      <a href="#apps" class="hero-icons" aria-label="See our live apps"><img src="img/apps/corner-icon.webp" width="46" height="46" alt="CORNER Shopping"><img src="img/apps/sarh-icon.webp" width="46" height="46" alt="Sarh"><img src="img/apps/madeinuae-icon.webp" width="46" height="46" alt="Made in UAE"><img src="img/apps/motozzle-icon.webp" width="46" height="46" alt="Motozzle"><img src="img/apps/eqra-icon.webp" width="46" height="46" alt="Eqra Wartaqi"><img src="img/apps/catering-icon.webp" width="46" height="46" alt="Catering Community"><img src="img/apps/wanasa-icon.webp" width="46" height="46" alt="Wanasa"><img src="img/apps/shshopping-icon.webp" width="46" height="46" alt="SH Shopping"><img src="img/apps/shopajy-icon.webp" width="46" height="46" alt="Shopajy"><img src="img/apps/greenisland-icon.webp" width="46" height="46" alt="Green Island Butchery"><img src="img/apps/rationhome-icon.webp" width="46" height="46" alt="Ration Home"><img src="img/apps/deadlines-icon.webp" width="46" height="46" alt="Deadlines UAE"><img src="img/apps/alhor-icon.webp" width="46" height="46" alt="ALHOR"><img src="img/apps/techverge-icon.webp" width="46" height="46" alt="TechVerge"></a>
+    </div>
+    <div class="hero-phones" aria-hidden="true"><div class="phone p-l"><img src="img/apps/motozzle-1.webp" width="420" height="912" alt=""></div><div class="phone p-r"><img src="img/apps/madeinuae-1.webp" width="420" height="912" alt=""></div><div class="phone p-c"><img src="img/apps/eqra-1.webp" width="420" height="912" alt="" fetchpriority="high"></div></div>
+  </div>
+</section>
+
+<!-- ============ CLIENT LOGOS ============ -->
+<section class="clients" aria-label="Our clients">
+  <div class="container"><h2 class="clients-title" data-i18n="cl_title">Businesses that work with us</h2></div>
+  <div class="marquee" dir="ltr"><div class="marquee-track "><span class="client-logo"><img src="img/clients/moi.webp" width="138" height="160" alt="Ministry of Interior" loading="lazy"></span><span class="client-logo"><img src="img/clients/shurooq.webp" width="153" height="170" alt="Shurooq" loading="lazy"></span><span class="client-logo"><img src="img/clients/5-1.webp" width="300" height="62" alt="DeFacto" loading="lazy"></span><span class="client-logo"><img src="img/clients/amorino.webp" width="300" height="156" alt="Amorino" loading="lazy"></span><span class="client-logo"><img src="img/clients/albayader.webp" width="165" height="170" alt="Al Bayader International" loading="lazy"></span><span class="client-logo"><img src="img/clients/grandoutlet.webp" width="300" height="94" alt="Grand Outlet" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-8.webp" width="300" height="167" alt="Tarboush Xpress" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-8.webp" width="300" height="119" alt="Flip Pro Trampoline Park" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-1.webp" width="247" height="170" alt="Al Bait Al Shami Restaurant and Cafe" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-0.webp" width="300" height="123" alt="Tent Jumeirah Restaurant" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-5.webp" width="189" height="170" alt="Cafe Amore" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-0.webp" width="196" height="170" alt="Little Manila" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-5.webp" width="223" height="170" alt="Family Farm Butchery" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-0.webp" width="161" height="170" alt="Artea Cafe" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-3.webp" width="241" height="170" alt="Samurai Sushi and Grill" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-6.webp" width="300" height="99" alt="Loranzo" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-1.webp" width="229" height="170" alt="Low Calories" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-3.webp" width="300" height="117" alt="Healthy Choice" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-6.webp" width="171" height="170" alt="Shawarma Station" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-10.webp" width="178" height="170" alt="Al Rawi" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-0.webp" width="156" height="170" alt="Shababeek" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-4.webp" width="300" height="162" alt="Bisco Sweet" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-7.webp" width="300" height="119" alt="Bento-Ya" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-5.webp" width="300" height="88" alt="Black Salt" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-7.webp" width="154" height="170" alt="Tornado" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-3.webp" width="300" height="112" alt="Ozone Excellence Consulting" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-4.webp" width="300" height="98" alt="Headz Up Gents Salon" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-2.webp" width="300" height="141" alt="Five Little Ducks" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-7.webp" width="300" height="68" alt="Millennial Capital" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-3.webp" width="300" height="63" alt="Kruzin" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-7.webp" width="257" height="170" alt="Baby Tailor" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-7.webp" width="172" height="170" alt="By Cloud Fragrance" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-8.webp" width="144" height="170" alt="Embro Craft" loading="lazy"></span><span class="client-logo"><img src="img/clients/moi.webp" width="138" height="160" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/shurooq.webp" width="153" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/5-1.webp" width="300" height="62" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/amorino.webp" width="300" height="156" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/albayader.webp" width="165" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/grandoutlet.webp" width="300" height="94" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-8.webp" width="300" height="167" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-8.webp" width="300" height="119" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-1.webp" width="247" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-0.webp" width="300" height="123" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-5.webp" width="189" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-0.webp" width="196" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-5.webp" width="223" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-0.webp" width="161" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-3.webp" width="241" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-6.webp" width="300" height="99" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-1.webp" width="229" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-3.webp" width="300" height="117" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-6.webp" width="171" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-10.webp" width="178" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-0.webp" width="156" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-4.webp" width="300" height="162" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-7.webp" width="300" height="119" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-5.webp" width="300" height="88" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-7.webp" width="154" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-3.webp" width="300" height="112" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-4.webp" width="300" height="98" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-2.webp" width="300" height="141" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-7.webp" width="300" height="68" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-3.webp" width="300" height="63" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-7.webp" width="257" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-7.webp" width="172" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-8.webp" width="144" height="170" alt="" loading="lazy"></span></div></div><div class="marquee" dir="ltr"><div class="marquee-track back"><span class="client-logo"><img src="img/clients/5-0.webp" width="300" height="49" alt="Le Royal Meridien Beach Resort and Spa Dubai" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-0.webp" width="295" height="170" alt="Dubai Miracle Garden" loading="lazy"></span><span class="client-logo"><img src="img/clients/alahli.webp" width="170" height="170" alt="Al Ahli Holding Group" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-5.webp" width="269" height="170" alt="Man&#x27;oushé" loading="lazy"></span><span class="client-logo"><img src="img/clients/pizzeria800.webp" width="213" height="170" alt="800 Degrees Pizzeria" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-3.webp" width="190" height="170" alt="Glazed" loading="lazy"></span><span class="client-logo"><img src="img/clients/advanced.webp" width="300" height="153" alt="Advanced Facilities Management" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-0.webp" width="300" height="154" alt="Al Farah" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-6.webp" width="300" height="151" alt="Paper Fig Desserts" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-4.webp" width="300" height="155" alt="Bait Al Khair Restaurant" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-6.webp" width="300" height="95" alt="Sis Burger" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-1.webp" width="300" height="100" alt="Wakeup Cafe" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-6.webp" width="143" height="170" alt="Kava Cafe" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-2.webp" width="201" height="170" alt="L&#x27;italiano&#x27;s" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-4.webp" width="300" height="117" alt="Maxzi The Good Food Shop" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-0.webp" width="300" height="155" alt="Cremolata" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-2.webp" width="157" height="160" alt="Burger Wings" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-4.webp" width="300" height="119" alt="Hamburg" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-7.webp" width="158" height="170" alt="Shezon Bakery and Cafe" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-11.webp" width="286" height="74" alt="Muscle Fuel Healthy Eating" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-3.webp" width="160" height="170" alt="B-Coffee" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-5.webp" width="300" height="36" alt="Sweetopia" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-2.webp" width="208" height="170" alt="La Bottega del Gelato" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-6.webp" width="149" height="170" alt="Hoof Speciality Coffee" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-6.webp" width="200" height="160" alt="Jurat Qahwa" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-2.webp" width="166" height="170" alt="Milado Barber Shop" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-1.webp" width="300" height="147" alt="Rouj" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-3.webp" width="152" height="170" alt="Rosa Flowers" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-2.webp" width="300" height="135" alt="JIR" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-4.webp" width="300" height="168" alt="BMC Air Filter" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-1.webp" width="152" height="170" alt="Welcome Sky Travel and Tourism" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-8.webp" width="286" height="170" alt="RZ Fashion House" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-9.webp" width="300" height="161" alt="Dar Al Zain" loading="lazy"></span><span class="client-logo"><img src="img/clients/5-0.webp" width="300" height="49" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-0.webp" width="295" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/alahli.webp" width="170" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-5.webp" width="269" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/pizzeria800.webp" width="213" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-3.webp" width="190" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/advanced.webp" width="300" height="153" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-0.webp" width="300" height="154" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-6.webp" width="300" height="151" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-4.webp" width="300" height="155" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-6.webp" width="300" height="95" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-1.webp" width="300" height="100" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-6.webp" width="143" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-2.webp" width="201" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-4.webp" width="300" height="117" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-0.webp" width="300" height="155" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-2.webp" width="157" height="160" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-4.webp" width="300" height="119" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-7.webp" width="158" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-11.webp" width="286" height="74" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-3.webp" width="160" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-5.webp" width="300" height="36" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-2.webp" width="208" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/12-6.webp" width="149" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/11-6.webp" width="200" height="160" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/6-2.webp" width="166" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-1.webp" width="300" height="147" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/7-3.webp" width="152" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-2.webp" width="300" height="135" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/8-4.webp" width="300" height="168" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-1.webp" width="152" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/9-8.webp" width="286" height="170" alt="" loading="lazy"></span><span class="client-logo"><img src="img/clients/10-9.webp" width="300" height="161" alt="" loading="lazy"></span></div></div>
+</section>
+
+<!-- ============ LIVE APPS ============ -->
+<section class="works" id="apps">
+  <div class="container">
+    <h2 data-i18n="ap_h2">Live apps you can download</h2>
+    <p class="section-sub" data-i18n="ap_sub">Real screens from the stores. Tap a button to install the app on your phone.</p>
+    <div class="app-grid" data-more="6">
+      <article class="app-card">
+        <a class="app-shots" style="background:#2a0a10" href="https://play.google.com/store/apps/details?id=com.codingeagle.yomi" data-ios="https://apps.apple.com/ae/app/id6762640344" target="_blank" rel="noopener" aria-label="CORNER Shopping"><img src="img/apps/corner-1.webp" width="420" height="913" alt="CORNER Shopping app screen 1" loading="lazy"><img src="img/apps/corner-2.webp" width="420" height="913" alt="CORNER Shopping app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/corner-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="CORNER Shopping" data-ar="كورنر للتسوق">CORNER Shopping</h3><p data-en="Shop many UAE stores in one app, with an AI assistant you can talk to." data-ar="تسوّق من متاجر إماراتية كثيرة في تطبيق واحد، مع مساعد ذكي تتحدث إليه.">Shop many UAE stores in one app, with an AI assistant you can talk to.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6762640344" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagle.yomi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#34332a" href="https://play.google.com/store/apps/details?id=com.codingeagles.sarh" data-ios="https://apps.apple.com/ae/app/id6823615589" target="_blank" rel="noopener" aria-label="Sarh"><img src="img/apps/sarh-1.webp" width="420" height="913" alt="Sarh app screen 1" loading="lazy"><img src="img/apps/sarh-2.webp" width="420" height="913" alt="Sarh app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/sarh-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Sarh" data-ar="صرح">Sarh</h3><p data-en="Building materials marketplace. Post a request and compare supplier offers." data-ar="سوق لمواد البناء. انشر طلبك وقارن عروض الموردين.">Building materials marketplace. Post a request and compare supplier offers.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6823615589" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagles.sarh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div><p class="app-extra"><img src="img/apps/sarhvendor-icon.webp" width="28" height="28" alt="" loading="lazy"><span data-en="Vendor app:" data-ar="تطبيق البائعين:">Vendor app:</span> <a href="https://apps.apple.com/ae/app/id6823617449" target="_blank" rel="noopener" data-en="App Store" data-ar="آب ستور">App Store</a> <a href="https://play.google.com/store/apps/details?id=com.codingeagles.sarhvendor" target="_blank" rel="noopener" data-en="Google Play" data-ar="جوجل بلاي">Google Play</a></p>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#0d4a38" href="https://play.google.com/store/apps/details?id=com.codingeagle.madeinuae" data-ios="https://apps.apple.com/ae/app/id6782914328" target="_blank" rel="noopener" aria-label="Made in UAE"><img src="img/apps/madeinuae-1.webp" width="420" height="909" alt="Made in UAE app screen 1" loading="lazy"><img src="img/apps/madeinuae-2.webp" width="420" height="909" alt="Made in UAE app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/madeinuae-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Made in UAE" data-ar="صنع في الإمارات">Made in UAE</h3><p data-en="Marketplace for products made across the Emirates." data-ar="سوق للمنتجات المصنوعة في الإمارات.">Marketplace for products made across the Emirates.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6782914328" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagle.madeinuae" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#2b2f34" href="https://play.google.com/store/apps/details?id=com.motozzle.app" data-ios="https://apps.apple.com/ae/app/id6821060889" target="_blank" rel="noopener" aria-label="Motozzle"><img src="img/apps/motozzle-1.webp" width="420" height="913" alt="Motozzle app screen 1" loading="lazy"><img src="img/apps/motozzle-2.webp" width="420" height="913" alt="Motozzle app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/motozzle-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Motozzle" data-ar="موتوزل">Motozzle</h3><p data-en="Buy, sell, rent and export cars in the UAE." data-ar="بيع وشراء وتأجير وتصدير السيارات في الإمارات.">Buy, sell, rent and export cars in the UAE.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6821060889" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.motozzle.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#7a5328" href="https://play.google.com/store/apps/details?id=ae.eqrawartaqi.app" data-ios="https://apps.apple.com/ae/app/id6835354068" target="_blank" rel="noopener" aria-label="Eqra Wartaqi"><img src="img/apps/eqra-1.webp" width="420" height="910" alt="Eqra Wartaqi app screen 1" loading="lazy"><img src="img/apps/eqra-2.webp" width="420" height="910" alt="Eqra Wartaqi app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/eqra-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Eqra Wartaqi" data-ar="اقرأ وارتقِ">Eqra Wartaqi</h3><p data-en="A UAE bookstore, with delivery across the Emirates." data-ar="مكتبة إماراتية مع توصيل إلى جميع الإمارات.">A UAE bookstore, with delivery across the Emirates.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6835354068" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=ae.eqrawartaqi.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#4a2318" href="https://play.google.com/store/apps/details?id=com.codingeagles.catering" data-ios="https://apps.apple.com/ae/app/id6827168141" target="_blank" rel="noopener" aria-label="Catering Community"><img src="img/apps/catering-1.webp" width="420" height="913" alt="Catering Community app screen 1" loading="lazy"><img src="img/apps/catering-2.webp" width="420" height="913" alt="Catering Community app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/catering-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Catering Community" data-ar="مجتمع الكيترينج">Catering Community</h3><p data-en="Find caterers and event vendors for any occasion." data-ar="اعثر على شركات الضيافة ومورّدي المناسبات.">Find caterers and event vendors for any occasion.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6827168141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagles.catering" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#c23a7c" href="https://play.google.com/store/apps/details?id=com.wanasahapp" data-ios="https://apps.apple.com/ae/app/id6670153552" target="_blank" rel="noopener" aria-label="Wanasa"><img src="img/apps/wanasa-1.webp" width="420" height="913" alt="Wanasa app screen 1" loading="lazy"><img src="img/apps/wanasa-2.webp" width="420" height="913" alt="Wanasa app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/wanasa-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Wanasa" data-ar="ونسة">Wanasa</h3><p data-en="A kids’ toy store in Kuwait." data-ar="متجر ألعاب أطفال في الكويت.">A kids’ toy store in Kuwait.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6670153552" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.wanasahapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#35438f" href="https://play.google.com/store/apps/details?id=com.codingeagle.SHShopping" data-ios="https://apps.apple.com/ae/app/id6744861147" target="_blank" rel="noopener" aria-label="SH Shopping"><img src="img/apps/shshopping-1.webp" width="420" height="913" alt="SH Shopping app screen 1" loading="lazy"><img src="img/apps/shshopping-2.webp" width="420" height="913" alt="SH Shopping app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/shshopping-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="SH Shopping" data-ar="SH للتسوق">SH Shopping</h3><p data-en="Household essentials, fashion and home décor." data-ar="مستلزمات منزلية وأزياء وديكور.">Household essentials, fashion and home décor.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6744861147" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagle.SHShopping" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#07403f" href="https://play.google.com/store/apps/details?id=com.shopajy" data-ios="https://apps.apple.com/ae/app/id6777558843" target="_blank" rel="noopener" aria-label="Shopajy"><img src="img/apps/shopajy-1.webp" width="420" height="913" alt="Shopajy app screen 1" loading="lazy"><img src="img/apps/shopajy-2.webp" width="420" height="913" alt="Shopajy app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/shopajy-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Shopajy" data-ar="شوباجي">Shopajy</h3><p data-en="Online shopping across many categories." data-ar="تسوّق إلكتروني في أقسام متنوعة.">Online shopping across many categories.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6777558843" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.shopajy" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#1f5f2a" href="https://play.google.com/store/apps/details?id=com.greenislandapp" data-ios="https://apps.apple.com/ae/app/id6746166638" target="_blank" rel="noopener" aria-label="Green Island Butchery"><img src="img/apps/greenisland-1.webp" width="420" height="913" alt="Green Island Butchery app screen 1" loading="lazy"><img src="img/apps/greenisland-2.webp" width="420" height="913" alt="Green Island Butchery app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/greenisland-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Green Island Butchery" data-ar="ملحمة الجزيرة الخضراء">Green Island Butchery</h3><p data-en="Order fresh meat, choosing the cut and packaging." data-ar="اطلب اللحوم الطازجة واختر التقطيع والتغليف.">Order fresh meat, choosing the cut and packaging.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6746166638" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.greenislandapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#4c7f35" href="https://play.google.com/store/apps/details?id=com.codingeagle.rationhome" data-ios="https://apps.apple.com/ae/app/id6502933155" target="_blank" rel="noopener" aria-label="Ration Home"><img src="img/apps/rationhome-1.webp" width="420" height="910" alt="Ration Home app screen 1" loading="lazy"><img src="img/apps/rationhome-2.webp" width="420" height="910" alt="Ration Home app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/rationhome-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Ration Home" data-ar="راشن هوم">Ration Home</h3><p data-en="Fresh meat and groceries delivered in the UAE." data-ar="توصيل اللحوم الطازجة والمواد الغذائية في الإمارات.">Fresh meat and groceries delivered in the UAE.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6502933155" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagle.rationhome" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#0e5a43" href="https://apps.apple.com/ae/app/id6843985846" data-ios="https://apps.apple.com/ae/app/id6843985846" target="_blank" rel="noopener" aria-label="Deadlines UAE"><img src="img/apps/deadlines-1.webp" width="420" height="913" alt="Deadlines UAE app screen 1" loading="lazy"><img src="img/apps/deadlines-2.webp" width="420" height="913" alt="Deadlines UAE app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/deadlines-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="Deadlines UAE" data-ar="Deadlines UAE">Deadlines UAE</h3><p data-en="Scan a document and get reminded before it expires." data-ar="صوّر وثيقتك وتلقَّ تذكيراً قبل انتهائها.">Scan a document and get reminded before it expires.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ae/app/id6843985846" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#6d1f2e" href="https://play.google.com/store/apps/details?id=com.halfmad.alhor.app" data-ios="https://apps.apple.com/gb/app/alhor/id1664758845" target="_blank" rel="noopener" aria-label="ALHOR"><img src="img/apps/alhor-1.webp" width="420" height="747" alt="ALHOR app screen 1" loading="lazy"><img src="img/apps/alhor-2.webp" width="420" height="747" alt="ALHOR app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/alhor-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="ALHOR" data-ar="الحر">ALHOR</h3><p data-en="Hunting and camping equipment store." data-ar="متجر مستلزمات الصيد والرحلات.">Hunting and camping equipment store.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/gb/app/alhor/id1664758845" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.halfmad.alhor.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+      <article class="app-card">
+        <a class="app-shots" style="background:#1d2f6b" href="https://play.google.com/store/apps/details?id=com.codingeagle.techVerge" data-ios="https://apps.apple.com/ph/app/techverge/id6520393543" target="_blank" rel="noopener" aria-label="TechVerge"><img src="img/apps/techverge-1.webp" width="420" height="747" alt="TechVerge app screen 1" loading="lazy"><img src="img/apps/techverge-2.webp" width="420" height="747" alt="TechVerge app screen 2" loading="lazy"></a>
+        <div class="app-info">
+          <img class="app-icon" src="img/apps/techverge-icon.webp" width="60" height="60" alt="" loading="lazy">
+          <div><h3 data-en="TechVerge" data-ar="تك فيرج">TechVerge</h3><p data-en="Mobile accessories, audio and car gadgets." data-ar="إكسسوارات الجوال والصوتيات وأجهزة السيارات.">Mobile accessories, audio and car gadgets.</p></div>
+        </div>
+        <div class="store-row"><a class="store" href="https://apps.apple.com/ph/app/techverge/id6520393543" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span data-en="App Store" data-ar="آب ستور">App Store</span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.codingeagle.techVerge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span data-en="Google Play" data-ar="جوجل بلاي">Google Play</span></a></div>
+      </article>
+    </div>
+    <button type="button" class="btn btn-navy more-btn" hidden data-en="Show all 14 apps" data-ar="عرض كل التطبيقات (14)">Show all 14 apps</button>
+  </div>
+</section>
+
+<!-- ============ LIVE WEBSITES ============ -->
+<section class="sites" id="websites">
+  <div class="container">
+    <h2 data-i18n="ws_h2">Live websites you can visit</h2>
+    <p class="section-sub" data-i18n="ws_sub">Each preview scrolls through the real page. Click it to open the website.</p>
+    <div class="site-grid" data-more="6">
+      <a class="site-card" href="https://www.tabeebymedicalcenter.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>tabeebymedicalcenter.com</b></span><span class="view"><img src="img/sites/tabeeby.webp" width="760" height="2375" alt="Tabeeby Medical Center website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Tabeeby Medical Center" data-ar="مركز طبيبي الطبي">Tabeeby Medical Center</strong><small data-en="Clinic with online booking, Sharjah" data-ar="مركز طبي مع حجز إلكتروني، الشارقة">Clinic with online booking, Sharjah</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://www.jaguar-realestate.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>jaguar-realestate.com</b></span><span class="view"><img src="img/sites/jaguar.webp" width="760" height="2375" alt="Jaguar Real Estate website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Jaguar Real Estate" data-ar="جاكوار العقارية">Jaguar Real Estate</strong><small data-en="Off-plan property in the UAE" data-ar="عقارات على الخارطة في الإمارات">Off-plan property in the UAE</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://muhannacraft.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>muhannacraft.com</b></span><span class="view"><img src="img/sites/muhannacraft.webp" width="760" height="2375" alt="Muhanna Craft website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Muhanna Craft" data-ar="مهنّا كرافت">Muhanna Craft</strong><small data-en="Handmade luxury gifts, Dubai" data-ar="هدايا فاخرة مصنوعة يدوياً، دبي">Handmade luxury gifts, Dubai</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://www.gmcomep.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>gmcomep.com</b></span><span class="view"><img src="img/sites/gmco.webp" width="760" height="2375" alt="GMCO Electromechanical website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="GMCO Electromechanical" data-ar="جي إم سي أو للأعمال الكهروميكانيكية">GMCO Electromechanical</strong><small data-en="MEP contractor, UAE" data-ar="مقاول أعمال كهروميكانيكية، الإمارات">MEP contractor, UAE</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://www.altamkinalriyadi.sa/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>altamkinalriyadi.sa</b></span><span class="view"><img src="img/sites/altamkin.webp" width="760" height="2375" alt="Altamkin Alriyadi website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Altamkin Alriyadi" data-ar="التمكين الريادي">Altamkin Alriyadi</strong><small data-en="Company setup in Saudi Arabia" data-ar="تأسيس الشركات في السعودية">Company setup in Saudi Arabia</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://ayshaalbusmait.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>ayshaalbusmait.com</b></span><span class="view"><img src="img/sites/aysha.webp" width="760" height="2375" alt="Dr. Aysha AlBusmait website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Dr. Aysha AlBusmait" data-ar="د. عائشة البوسميط">Dr. Aysha AlBusmait</strong><small data-en="Executive coach, UAE" data-ar="مدربة تنفيذية، الإمارات">Executive coach, UAE</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://gerard-snowy.vercel.app/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>gerard-snowy.vercel.app</b></span><span class="view"><img src="img/sites/gerard.webp" width="760" height="2375" alt="Gerard Cafe website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Gerard Cafe" data-ar="جيرار كافيه">Gerard Cafe</strong><small data-en="Digital menu" data-ar="قائمة طعام رقمية">Digital menu</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://brightcandle.ae/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>brightcandle.ae</b></span><span class="view"><img src="img/sites/brightcandle.webp" width="760" height="2375" alt="Bright Candle Advertising website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Bright Candle Advertising" data-ar="برايت كاندل للإعلان">Bright Candle Advertising</strong><small data-en="Outdoor advertising, Dubai" data-ar="إعلانات خارجية، دبي">Outdoor advertising, Dubai</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://mostafaalalkamy.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>mostafaalalkamy.com</b></span><span class="view"><img src="img/sites/mostafa.webp" width="760" height="2375" alt="Mostafa Alalkamy website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Mostafa Alalkamy" data-ar="مصطفى العلقامي">Mostafa Alalkamy</strong><small data-en="Marketing expert and trainer" data-ar="خبير ومدرب تسويق">Marketing expert and trainer</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://cpos.ae/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>cpos.ae</b></span><span class="view"><img src="img/sites/cpos.webp" width="760" height="2375" alt="CPOS website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="CPOS" data-ar="سيبوس">CPOS</strong><small data-en="Restaurant POS system" data-ar="نظام نقاط بيع للمطاعم">Restaurant POS system</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://www.made-in-uae.shop/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>made-in-uae.shop</b></span><span class="view"><img src="img/sites/madeinuae.webp" width="760" height="2375" alt="Made in UAE website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Made in UAE" data-ar="صنع في الإمارات">Made in UAE</strong><small data-en="Marketplace app website" data-ar="موقع تطبيق السوق">Marketplace app website</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://freejhills.com/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>freejhills.com</b></span><span class="view"><img src="img/sites/freejhills.webp" width="760" height="475" alt="FreejHills website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="FreejHills" data-ar="فريج هيلز">FreejHills</strong><small data-en="Property listings by QR code" data-ar="عقارات عبر رمز QR">Property listings by QR code</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card" href="https://mubarak-elsheikh.online/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>mubarak-elsheikh.online</b></span><span class="view"><img src="img/sites/mubarak.webp" width="760" height="2375" alt="Mubarak Elsheikh website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Mubarak Elsheikh" data-ar="مبارك الشيخ">Mubarak Elsheikh</strong><small data-en="Wedding planning workshop" data-ar="ورشة تنظيم حفلات الزفاف">Wedding planning workshop</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card still" href="https://cathydoll.me/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>cathydoll.me</b></span><span class="view"><img src="img/sites/cathydoll.webp" width="760" height="771" alt="Cathy Doll website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Cathy Doll" data-ar="كاثي دول">Cathy Doll</strong><small data-en="Beauty online store" data-ar="متجر منتجات تجميل">Beauty online store</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card still" href="https://tamrq.ae/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>tamrq.ae</b></span><span class="view"><img src="img/sites/tamr.webp" width="760" height="760" alt="Tamr wa Qahwa website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="Tamr wa Qahwa" data-ar="تمر وقهوة">Tamr wa Qahwa</strong><small data-en="Dates and coffee online store" data-ar="متجر تمور وقهوة">Dates and coffee online store</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+      <a class="site-card still" href="https://kinstore.ae/" target="_blank" rel="noopener">
+        <span class="browser"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>kinstore.ae</b></span><span class="view"><img src="img/sites/kinstore.webp" width="760" height="760" alt="KinStore website" loading="lazy"></span></span>
+        <span class="site-info"><span><strong data-en="KinStore" data-ar="كين ستور">KinStore</strong><small data-en="Oral care online store" data-ar="متجر منتجات العناية بالفم">Oral care online store</small></span><em data-en="Visit website" data-ar="زيارة الموقع">Visit website</em></span>
+      </a>
+    </div>
+    <button type="button" class="btn btn-navy more-btn" hidden data-en="Show all 16 websites" data-ar="عرض كل المواقع (16)">Show all 16 websites</button>
+    <div class="work-cta">
+      <p data-i18n="wc_t">Want an app or website like these? Tell us your idea.</p>
+      <div><a href="https://wa.me/971503672084" target="_blank" rel="noopener" class="btn btn-gold"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب">Chat on WhatsApp</span></a><a href="#contact" class="btn btn-ghost" data-i18n="wc_b">Send your request</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI AGENTS PLATFORM ============ -->
+<section class="aiwork" id="ai-work">
+  <div class="container ai-grid">
     <div>
-      <h1 class="reveal in" data-i18n-html="hero_h1">Where the vision <span class="gold"> takes shape.</span><br> and the future <span class="gold">is built.</span></h1>
-      <p class="hero-sub reveal in reveal-d1" data-i18n="hero_sub">We develop advanced solutions in the ever-evolving space of AI and Mobile App Development</p>
-      <div class="hero-cta-row reveal in reveal-d2">
-        <a href="agents.html" data-agents-link class="btn btn-gold" style="color:#fff" data-i18n="hero_cta">Try our AI Agents</a>
-        <a href="#services" class="btn btn-ghost" data-i18n="hero_cta2">Explore Services</a>
-      </div>
-      <div class="trust-badges reveal in reveal-d3">
-        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span data-i18n="badge_iso">Mobile App Development</span></span>
-        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4 4 4 0 0 1 4 4v4a4 4 0 0 1-4 4 4 4 0 0 1-8 0 4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4 4 4 0 0 1 4-4z"/></svg><span data-i18n="badge_sec">AI Developments</span></span>
-        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.3L12 16.7l-6.2 4.5 2.4-7.3L2 9.4h7.6z"/></svg><span data-i18n="badge_rated">Top-Rated in UAE</span></span>
-      </div>
+      <h2 data-i18n="ai_h2">AI agents that answer your customers</h2>
+      <p class="section-sub" data-i18n="ai_sub">Watsin is our own platform. Its agents reply on WhatsApp, Instagram and your website, and it is live today.</p>
+      <div class="ai-btns"><a href="https://watsin.net" target="_blank" rel="noopener" class="btn btn-navy" data-i18n="ai_b">Visit watsin.net</a><a href="agents.html" data-agents-link class="btn btn-line" data-i18n="sol_cta">Try our AI Agents</a></div>
     </div>
-    <div class="hero-visual reveal in reveal-d3">
-      <div class="hero-card" id="heroCard">
-        <svg class="uae-anim" viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated skyline of the United Arab Emirates">
-          <!-- stars -->
-          <circle class="star" cx="42" cy="42" r="2"/>
-          <circle class="star s2" cx="252" cy="55" r="1.8"/>
-          <circle class="star s3" cx="120" cy="26" r="1.6"/>
-          <circle class="star s4" cx="370" cy="86" r="1.8"/>
-          <circle class="star s2" cx="26" cy="98" r="1.5"/>
-          <circle class="star s3" cx="300" cy="30" r="2"/>
-          <!-- glowing moon -->
-          <circle class="moon" cx="338" cy="46" r="10"/>
-          <!-- Burj Al Arab -->
-          <path class="skl d1" d="M55 235 V150 Q57 95 108 88 L108 235"/>
-          <path class="skl d1" d="M70 235 V112 M55 150 H108"/>
-          <!-- Burj Khalifa -->
-          <path class="skl d2" d="M168 235 V190 h9 V150 h8 V110 h7 V80 L200 35 L208 80 V110 h7 V150 h8 V190 h9 V235"/>
-          <!-- surrounding towers -->
-          <path class="skl d3" d="M280 235 V160 L298 146 L316 160 V235 M290 235 V170 M306 235 V170"/>
-          <path class="skl d4" d="M126 235 V185 h24 V235 M246 235 V178 h20 V235"/>
-          <!-- window lights -->
-          <circle class="star s2" cx="196" cy="130" r="1.4"/>
-          <circle class="star s4" cx="204" cy="165" r="1.4"/>
-          <circle class="star s3" cx="298" cy="185" r="1.4"/>
-          <circle class="star" cx="81" cy="160" r="1.4"/>
-          <!-- ground line -->
-          <path class="skl" d="M18 235 H382"/>
-          <!-- UAE flag -->
-          <g class="flag-band">
-            <rect x="350" y="168" width="2.5" height="67" fill="var(--gold)"/>
-            <rect x="352.5" y="168" width="4.5" height="16" fill="#CE1126"/>
-            <rect x="357" y="168" width="16" height="5.4" fill="#00843D"/>
-            <rect x="357" y="173.4" width="16" height="5.3" fill="#F4F1EA"/>
-            <rect x="357" y="178.7" width="16" height="5.3" fill="#1A1A1A"/>
-          </g>
-        </svg>
-        <p class="uae-caption" data-i18n="uae_caption">Proudly serving the UAE since 2015</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PRIMARY SERVICES ============ -->
-<section class="featured" id="services">
-  <div class="container">
-    <span class="section-label reveal" data-i18n="feat_label">What we do best</span>
-    <h2 class="reveal" data-i18n="feat_h2">Core Expertise</h2>
-    <p class="section-sub reveal reveal-d1" data-i18n="feat_sub">Two disciplines. One mission: products that move your business forward.</p>
-    <div class="featured-grid">
-      <article class="feature-card reveal">
-        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9.5 2a3.5 3.5 0 0 0-3.45 2.9A4 4 0 0 0 3 8.5c0 .8.24 1.55.64 2.18A4 4 0 0 0 2 14a4 4 0 0 0 3.05 3.89A3.5 3.5 0 0 0 12 19.5v-14A3.5 3.5 0 0 0 9.5 2z"/><path d="M14.5 2a3.5 3.5 0 0 1 3.45 2.9A4 4 0 0 1 21 8.5c0 .8-.24 1.55-.64 2.18A4 4 0 0 1 22 14a4 4 0 0 1-3.05 3.89A3.5 3.5 0 0 1 12 19.5"/><path d="M12 8h2.5M12 13h3"/></svg></div>
-        <h3 data-i18n="svc_ai_t">AI / ML</h3>
-        <p data-i18n="svc_ai_d">Crafting smart algorithms, automating tasks, and scaling ML to spur swift business growth and insights.</p>
-      </article>
-      <article class="feature-card reveal reveal-d1">
-        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 5h4M11 18.5h2"/></svg></div>
-        <h3 data-i18n="svc_app_t">Mobile App Development</h3>
-        <p data-i18n="svc_app_d">Building scalable, high-performance mobile applications tailored to business needs, ensuring seamless user experience and rapid deployment.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ STATS ============ -->
-<section class="stats" aria-label="Key statistics">
-  <div class="container stats-grid">
-    <div class="stat reveal reveal-d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><div class="stat-num"><span class="count" data-target="80">0</span><span class="suffix">+</span></div><div class="stat-label" data-i18n="st_cust">Recurring Customers</div></div>
-    <div class="stat reveal reveal-d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><div class="stat-num"><span class="count" data-target="50">0</span><span class="suffix">+</span></div><div class="stat-label" data-i18n="st_proj">Projects Delivered</div></div>
-    <div class="stat reveal reveal-d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div class="stat-num"><span class="count" data-target="2015" data-plain="1">0</span></div><div class="stat-label" data-i18n="st_est">Established Year</div></div>
-    <div class="stat reveal reveal-d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div class="stat-num">24/7</div><div class="stat-label" data-i18n="st_sup">Support Available</div></div>
-  </div>
-</section>
-
-<!-- ============ OUR WORKS ============ -->
-<!-- ============ HAPPY CUSTOMERS (logo marquee) ============ -->
-<section class="clients" aria-label="Our happy customers">
-  <div class="container">
-    <p class="clients-title reveal" data-i18n="cl_title">Trusted by happy customers</p>
-  </div>
-  <!-- Logos are generated from the script below. Add files named
-       logo1.png, logo2.png, logo3.png ... in this folder, then set
-       CLIENT_LOGO_COUNT in the script to how many you added. -->
-  <div class="marquee"><div class="marquee-track" id="clientTrack"></div></div>
-</section>
-
-<!-- ============ OUR WORKS ============ -->
-<section class="works" id="works">
-  <div class="container">
-    <span class="section-label reveal" data-i18n="wk_label">Our portfolio</span>
-    <h2 class="reveal" data-i18n="wk_h2">Our Works</h2>
-    <p class="section-sub reveal reveal-d1" data-i18n="wk_sub">Trusted by businesses across the UAE and the GCC.</p>
-    <div class="works-tabs reveal reveal-d1" role="group" aria-label="Filter works">
-      <button class="wtab active" data-filter="all" data-i18n="wk_all">All</button>
-      <button class="wtab" data-filter="ai" data-i18n="wk_agents">AI Agents</button>
-      <button class="wtab" data-filter="app" data-i18n="wk_apps">Mobile Apps</button>
-      <button class="wtab" data-filter="web" data-i18n="wk_webs">Websites</button>
-    </div>
-    <!-- Cards are generated automatically from the WORKS list in the script below.
-         To add a new project, scroll to "OUR WORKS DATA" in the script section at the bottom of this file. -->
-    <div class="works-grid" id="worksGrid"></div>
+    <a class="browser" href="https://watsin.net" target="_blank" rel="noopener" aria-label="Watsin"><span class="bar" dir="ltr"><i></i><i></i><i></i><b>watsin.net</b></span><img src="img/sites/watsin.webp" width="1000" height="781" alt="Watsin AI agents platform website" loading="lazy"></a>
   </div>
 </section>
 
@@ -698,6 +877,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </section>
+
+<!-- ============ PRIMARY SERVICES ============ -->
+<section class="featured" id="services">
+  <div class="container">
+    <span class="section-label reveal" data-i18n="feat_label">What we do best</span>
+    <h2 class="reveal" data-i18n="feat_h2">Core Expertise</h2>
+    <p class="section-sub reveal reveal-d1" data-i18n="feat_sub">Two disciplines. One mission: products that move your business forward.</p>
+    <div class="featured-grid">
+      <article class="feature-card reveal">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9.5 2a3.5 3.5 0 0 0-3.45 2.9A4 4 0 0 0 3 8.5c0 .8.24 1.55.64 2.18A4 4 0 0 0 2 14a4 4 0 0 0 3.05 3.89A3.5 3.5 0 0 0 12 19.5v-14A3.5 3.5 0 0 0 9.5 2z"/><path d="M14.5 2a3.5 3.5 0 0 1 3.45 2.9A4 4 0 0 1 21 8.5c0 .8-.24 1.55-.64 2.18A4 4 0 0 1 22 14a4 4 0 0 1-3.05 3.89A3.5 3.5 0 0 1 12 19.5"/><path d="M12 8h2.5M12 13h3"/></svg></div>
+        <h3 data-i18n="svc_ai_t">AI / ML</h3>
+        <p data-i18n="svc_ai_d">Crafting smart algorithms, automating tasks, and scaling ML to spur swift business growth and insights.</p>
+      </article>
+      <article class="feature-card reveal reveal-d1">
+        <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 5h4M11 18.5h2"/></svg></div>
+        <h3 data-i18n="svc_app_t">Mobile App Development</h3>
+        <p data-i18n="svc_app_d">Building scalable, high-performance mobile applications tailored to business needs, ensuring seamless user experience and rapid deployment.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Key statistics">
+  <div class="container stats-grid">
+    <div class="stat reveal reveal-d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><div class="stat-num"><span class="count" data-target="80">80</span><span class="suffix">+</span></div><div class="stat-label" data-i18n="st_cust">Recurring Customers</div></div>
+    <div class="stat reveal reveal-d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><div class="stat-num"><span class="count" data-target="50">50</span><span class="suffix">+</span></div><div class="stat-label" data-i18n="st_proj">Projects Delivered</div></div>
+    <div class="stat reveal reveal-d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div class="stat-num"><span class="count" data-target="2015" data-plain="1">2015</span></div><div class="stat-label" data-i18n="st_est">Established Year</div></div>
+    <div class="stat reveal reveal-d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div class="stat-num">24/7</div><div class="stat-label" data-i18n="st_sup">Support Available</div></div>
+  </div>
+</section>
+
+
 
 <!-- ============ WHY DUNE / ABOUT ============ -->
 <section class="why" id="about">
@@ -1015,12 +1227,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 /* ================= I18N ================= */
 const I18N = {
 en:{
+  nav_sites:"Websites",
+  nav_apps:"Apps",
+  ai_b:"Visit watsin.net",
+  ai_sub:"Watsin is our own platform. Its agents reply on WhatsApp, Instagram and your website, and it is live today.",
+  ai_h2:"AI agents that answer your customers",
+  wc_b:"Send your request",
+  wc_t:"Want an app or website like these? Tell us your idea.",
+  ws_sub:"Each preview scrolls through the real page. Click it to open the website.",
+  ws_h2:"Live websites you can visit",
+  ap_sub:"Real screens from the stores. Tap a button to install the app on your phone.",
+  ap_h2:"Live apps you can download",
   skip:"Skip to content",
   tagline:"Artificial Intelligence Services",
   nav_services:"Services", nav_about:"About", nav_contact:"Contact", nav_consult:"Free Consultation", nav_agents:"AI Agents", sol_cta:"Try our AI Agents",
-  hero_h1:'Innovation with <span class="gold">Confidence.</span><br>Impact Without <span class="gold">Delay.</span>',
-  hero_sub:"We develop advanced solutions in the ever-evolving space of AI and Mobile App Development",
-  hero_cta:"Try our AI Agents", hero_cta2:"Explore Services",
+  hero_h1:"We build apps and websites you can try right now",
+  hero_sub:"DUNE is a mobile app, website and AI company in Dubai. 14 apps and 16 websites below are live. Open any of them before you talk to us.",
+  hero_cta:"See our live work", hero_cta2:"Explore Services",
   badge_iso:"Mobile App Development", badge_sec:"AI Developments", badge_rated:"Top-Rated in UAE",
   chip_ai:"AI / ML", chip_app:"Mobile Apps", scroll:"Scroll",
   feat_label:"What we do best", feat_h2:"Core Expertise",
@@ -1036,7 +1259,7 @@ en:{
   cat_app:"Mobile Application", cat_web:"E-Commerce Website",
   wk_play:"Play Store", wk_appstore:"App Store", wk_visit:"Visit Website",
   wk_agents:"AI Agents", cat_ai:"AI Agent", wk_know:"Know More",
-  cl_title:"Trusted by happy customers",
+  cl_title:"Businesses that work with us",
   ft_parent:'DUNE AI is proudly part of the <strong>Cyber Pixel</strong> family of companies.',
   ag1:"Instagram Accounts", ag2:"E-Commerce Stores", ag3:"Retail Stores", ag4:"Restaurants",
   ag5:"Real-Estate", ag6:"Cleaning Services", ag7:"Properties Management", ag8:"Car Rental",
@@ -1086,12 +1309,23 @@ en:{
   wa_tip:"Chat with us on WhatsApp"
 },
 ar:{
+  nav_sites:"المواقع",
+  nav_apps:"التطبيقات",
+  ai_b:"زيارة watsin.net",
+  ai_sub:"واتسن منصتنا الخاصة. يرد وكلاؤها على واتساب وإنستغرام وموقعك، وهي تعمل الآن.",
+  ai_h2:"وكلاء ذكاء اصطناعي يردّون على عملائك",
+  wc_b:"أرسل طلبك",
+  wc_t:"تريد تطبيقاً أو موقعاً مثل هذه؟ أخبرنا بفكرتك.",
+  ws_sub:"تعرض المعاينات صفحات حقيقية. اضغط على أي منها لفتح الموقع.",
+  ws_h2:"مواقع يمكنك زيارتها الآن",
+  ap_sub:"صور حقيقية من المتاجر. اضغط الزر لتثبيت التطبيق على هاتفك.",
+  ap_h2:"تطبيقات يمكنك تحميلها الآن",
   skip:"تخطي إلى المحتوى",
   tagline:"خدمات الذكاء الاصطناعي",
   nav_services:"خدماتنا", nav_about:"من نحن", nav_contact:"تواصل معنا", nav_consult:"استشارة مجانية", nav_agents:"وكلاء الذكاء الاصطناعي", sol_cta:"جرّب وكلاء الذكاء الاصطناعي",
-  hero_h1:'حيث تتشكل <span class="gold">الرؤية.</span><br>ويبنى  <span class="gold">المستقبل.</span>',
-  hero_sub:"نطوّر حلولاً متقدمة في عالم الذكاء الاصطناعي وتطوير تطبيقات الجوال المتسارع",
-  hero_cta:"جرّب وكلاء الذكاء الاصطناعي", hero_cta2:"استكشف خدماتنا",
+  hero_h1:"نبني تطبيقات ومواقع يمكنك تجربتها الآن",
+  hero_sub:"DUNE شركة في دبي لتطوير التطبيقات والمواقع وحلول الذكاء الاصطناعي. لدينا أدناه 14 تطبيقاً و16 موقعاً تعمل الآن. افتح أياً منها قبل أن تتحدث إلينا.",
+  hero_cta:"شاهد أعمالنا", hero_cta2:"استكشف خدماتنا",
   badge_iso:"تطوير تطبيقات الجوال", badge_sec:"تطوير الذكاء الاصطناعي", badge_rated:"الأعلى تقييماً في الإمارات",
   chip_ai:"ذكاء اصطناعي", chip_app:"تطبيقات الجوال", scroll:"مرّر",
   feat_label:"ما نتقنه", feat_h2:"خبراتنا الأساسية",
@@ -1107,7 +1341,7 @@ ar:{
   cat_app:"تطبيق جوال", cat_web:"موقع تجارة إلكترونية",
   wk_play:"جوجل بلاي", wk_appstore:"آب ستور", wk_visit:"زيارة الموقع",
   wk_agents:"وكلاء الذكاء الاصطناعي", cat_ai:"وكيل ذكاء اصطناعي", wk_know:"اعرف المزيد",
-  cl_title:"عملاء سعداء يثقون بنا",
+  cl_title:"شركات تتعامل معنا",
   ft_parent:'تُعد DUNE AI بكل فخر إحدى شركات <strong>Cyber Pixel</strong>.',
   ag1:"حسابات إنستغرام", ag2:"المتاجر الإلكترونية", ag3:"متاجر التجزئة", ag4:"المطاعم",
   ag5:"العقارات", ag6:"خدمات التنظيف", ag7:"إدارة الأملاك", ag8:"تأجير السيارات",
@@ -1177,6 +1411,7 @@ function applyLang(next){
     const k = el.getAttribute("data-i18n-ph");
     if(dict[k] !== undefined) el.placeholder = dict[k];
   });
+  document.querySelectorAll("[data-en]").forEach(el=>{ el.textContent = el.getAttribute(next === "ar" ? "data-ar" : "data-en"); });
   document.documentElement.lang = next === "ar" ? "ar" : "en";
   document.documentElement.dir  = next === "ar" ? "rtl" : "ltr";
   langLabel.textContent = next === "ar" ? "English" : "العربية";
@@ -1195,94 +1430,31 @@ function applyLang(next){
 }
 langToggle.addEventListener("click", ()=> applyLang(lang === "en" ? "ar" : "en"));
 
-/* ================= OUR WORKS DATA =================
-   HOW TO ADD A NEW PROJECT — add one object to the WORKS list:
-   {
-     name: "Project Name",
-     cat:  "app"  (Mobile App)  or  "web"  (Website),
-     img:  "https://... cover image URL"  (or "" for an automatic placeholder),
-     play: "https://play.google.com/..."   <- optional, Play Store link
-     appstore: "https://apps.apple.com/..."<- optional, App Store link
-     site: "https://..."                   <- optional, website link
-   }
-   Save the file — the card, filtering and translations are automatic.
-================================================== */
-const WORKS = [
-  {name:"Watsin AI Agents Platform", cat:"ai", img:"watsin.png", know:"https://watsin.net"},
-  {name:"ALHOR APP", cat:"app", img:"alhor.png", play:"https://play.google.com/store/apps/details?id=com.halfmad.alhor.app", appstore:"https://apps.apple.com/gb/app/alhor/id1664758845"},
-  {name:"Tech Verge", cat:"app", img:"techverge.png", play:"https://play.google.com/store/apps/details?id=com.codingeagle.techVerge&hl=en", appstore:"https://apps.apple.com/ph/app/techverge/id6520393543"},
-  {name:"Cathydoll", cat:"web", img:"Cathydoll.png", site:"https://cathydoll.me/"},
-  {name:"Tamr wa Qahwa", cat:"web", img:"tamr.png", site:"https://tamrq.ae/"},
-  {name:"KinStore", cat:"web", img:"kinstore.png", site:"https://kinstore.ae/"},
-];
-
-const worksGrid = document.getElementById("worksGrid");
-const extIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>';
-
-function renderWorks(){
-  const t = I18N[lang];
-  const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
-  worksGrid.innerHTML = WORKS.map((w,i)=>{
-    const catKey = w.cat === "app" ? "cat_app" : w.cat === "ai" ? "cat_ai" : "cat_web";
-    const links =
-      (w.know ? '<a href="'+esc(w.know)+'" target="_blank" rel="noopener">'+extIcon+'<span data-i18n="wk_know">'+t.wk_know+'</span></a>' : '') +
-      (w.play ? '<a href="'+esc(w.play)+'" target="_blank" rel="noopener">'+extIcon+'<span data-i18n="wk_play">'+t.wk_play+'</span></a>' : '') +
-      (w.appstore ? '<a href="'+esc(w.appstore)+'" target="_blank" rel="noopener">'+extIcon+'<span data-i18n="wk_appstore">'+t.wk_appstore+'</span></a>' : '') +
-      (w.site ? '<a href="'+esc(w.site)+'" target="_blank" rel="noopener">'+extIcon+'<span data-i18n="wk_visit">'+t.wk_visit+'</span></a>' : '');
-    const initials = w.name.split(" ").map(s=>s[0]).join("").slice(0,3).toUpperCase();
-    const thumb = w.img
-      ? '<img src="'+esc(w.img)+'" alt="'+esc(w.name)+'" loading="lazy">'
-      : '<div class="ph">'+initials+'</div>';
-    const delay = i%3===1 ? " reveal-d1" : i%3===2 ? " reveal-d2" : "";
-    return '<article class="work-card reveal'+delay+'" data-cat="'+w.cat+'" data-initials="'+initials+'">'+
-      '<div class="work-thumb">'+thumb+'</div>'+
-      '<div class="work-body"><h3>'+esc(w.name)+'</h3>'+
-      '<span class="work-cat" data-i18n="'+catKey+'">'+t[catKey]+'</span>'+
-      '<div class="work-links">'+links+'</div></div></article>';
-  }).join("");
-  // image fallback -> placeholder with initials
-  worksGrid.querySelectorAll(".work-thumb img").forEach(img=>{
-    img.addEventListener("error", ()=>{
-      const card = img.closest(".work-card");
-      const ph = document.createElement("div");
-      ph.className = "ph";
-      ph.textContent = card.dataset.initials;
-      img.replaceWith(ph);
-    });
-  });
-}
-renderWorks();
-
-/* ========= HAPPY CUSTOMERS MARQUEE =========
-   Add image files named logo1.png, logo2.png, logo3.png ... next to this
-   file, then update CLIENT_LOGO_COUNT below to match how many you added.
-   Until a file exists, a neutral "logoN" placeholder shows in its place. */
-const CLIENT_LOGO_COUNT = 3;
-const clientTrack = document.getElementById("clientTrack");
-if(clientTrack){
-  let html = "";
-  for(let pass=0; pass<2; pass++){
-    for(let i=1; i<=CLIENT_LOGO_COUNT; i++){
-      html += '<div class="client-logo">'
-            +   '<img src="logo'+i+'.png" alt="Happy customer '+i+'" loading="lazy" '
-            +        'onerror="this.parentNode.classList.add(\'empty\');this.remove();">'
-            +   '<span class="client-ph">logo'+i+'</span>'
-            + '</div>';
-    }
-  }
-  clientTrack.innerHTML = html;
-}
-
-document.querySelectorAll(".wtab").forEach(btn=>{
+/* ================= LIVE WORK =================
+   App and website cards are plain HTML in the "LIVE APPS" and "LIVE WEBSITES"
+   sections. To add one, copy a card and change its text (data-en / data-ar),
+   links and images (img/apps, img/sites). */
+// phones: show the first 6, then all on request
+document.querySelectorAll("[data-more]").forEach(grid=>{
+  const btn = grid.nextElementSibling;
+  grid.classList.add("collapsed");
+  btn.hidden = false;
   btn.addEventListener("click", ()=>{
-    document.querySelectorAll(".wtab").forEach(b=> b.classList.toggle("active", b===btn));
-    const f = btn.dataset.filter;
-    worksGrid.querySelectorAll(".work-card").forEach(c=>{
-      c.classList.toggle("hide", f !== "all" && c.dataset.cat !== f);
-      c.classList.add("in");
-    });
+    const next = grid.children[+grid.dataset.more];
+    grid.classList.remove("collapsed");
+    const link = next && (next.matches("a") ? next : next.querySelector("a"));
+    if(link) link.focus({preventScroll:true});
   });
 });
+// on Apple devices the app picture opens the App Store
+if(/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)){
+  document.querySelectorAll("a[data-ios]").forEach(a=>{ a.href = a.dataset.ios; });
+}
+// touch screens have no hover: scroll the preview while it is in the middle of the screen
+if(window.matchMedia("(hover: none)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const playObs = new IntersectionObserver(es=> es.forEach(en=> en.target.classList.toggle("play", en.isIntersecting)), {rootMargin:"-30% 0px -30% 0px", threshold:.5});
+  document.querySelectorAll(".site-card:not(.still)").forEach(c=> playObs.observe(c));
+}
 
 
 /* ================= NAV ================= */
@@ -1310,7 +1482,7 @@ document.addEventListener("keydown", e=>{ if(e.key==="Escape") setMenu(false); }
 /* Active section highlight */
 const navAnchors = document.querySelectorAll(".nav-links a");
 const sectionMap = {services: "#services", about: "#about", contact: "#contact"};
-const watched = ["services","about","contact"].map(id=>document.getElementById(id)).filter(Boolean);
+const watched = ["apps","websites","services","about","contact"].map(id=>document.getElementById(id)).filter(Boolean);
 const activeObs = new IntersectionObserver(entries=>{
   entries.forEach(en=>{
     if(en.isIntersecting){
